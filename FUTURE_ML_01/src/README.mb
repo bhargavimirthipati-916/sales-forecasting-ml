@@ -1,0 +1,104 @@
+# 📊 Machine Learning Dashboard (Streamlit)
+
+## 🚀 Overview
+
+An interactive data analysis dashboard built using **Streamlit** that allows users to upload CSV datasets and instantly explore, visualize, and understand their data without writing code.
+
+This project demonstrates practical skills in **data handling, visualization, and UI development**, making it suitable for beginner-to-intermediate machine learning portfolios.
+
+---
+
+## ✨ Key Features
+
+* 📂 Upload and analyze any CSV dataset
+* 🔍 Instant dataset preview
+* 📊 Automated data insights (rows, columns, statistics)
+* 📈 Dynamic visualizations (bar charts & line charts)
+* 🎯 Column-wise analysis with interactive selection
+* ⚡ Fast, lightweight, and user-friendly interface
+
+---
+
+## 🛠️ Tech Stack
+
+* **Python**
+* **Streamlit**
+* **Pandas**
+* **NumPy**
+
+---
+
+## 📁 Project Structure
+
+```
+FUTURE_ML_01/
+│
+├── src/
+│   └── app.py          # Main Streamlit application
+│
+├── requirements.txt   # Dependencies
+└── README.md          # Project documentation
+```
+
+---
+
+## ▶️ Getting Started
+
+### 1️⃣ Clone the Repository
+
+```
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+```
+
+### 2️⃣ Install Dependencies
+
+```
+pip install -r requirements.txt
+```
+
+### 3️⃣ Run the Application
+
+```
+cd src
+streamlit run app.py
+```
+
+---
+
+## 📊 How It Works
+
+1. Upload a CSV file through the sidebar
+2. The app reads and processes the dataset using Pandas
+3. Users can select any column for analysis
+4. Visualizations and statistics are generated dynamically
+
+---
+
+## 💡 Use Cases
+
+* Exploratory Data Analysis (EDA)
+* Beginner ML projects
+* Quick dataset visualization
+* Learning Streamlit dashboards
+
+---
+
+## 📌 Future Enhancements
+
+* 🤖 Add machine learning model predictions
+* 🎛️ Advanced filtering & data cleaning options
+* 📉 More visualization types (histograms, scatter plots)
+* 🌐 Deploy as a live web application
+
+---
+
+## 🙌 Acknowledgment
+
+This project is built as part of a Machine Learning learning journey to strengthen practical implementation skills.
+
+---
+
+## ⭐ If you like this project
+
+Give it a ⭐ on GitHub and share your feedback!
